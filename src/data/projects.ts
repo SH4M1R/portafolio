@@ -2,7 +2,7 @@ import type { ImageMetadata } from 'astro';
 import botica from '../assets/Botica.webp';
 import mass from '../assets/Mass.webp';
 import miahorro from '../assets/Miahorro.webp';
-import modastyle from '../assets/Modastyle.webp';
+import microservicios from '../assets/Microservicios.webp';
 
 export interface Project {
   title: string;
@@ -57,17 +57,13 @@ export const projects: Project[] = [
     repos: [{ label: 'Repositorio', url: 'https://github.com/SH4M1R/Catalogo' }],
   },
   {
-    title: 'ModaStyle',
-    subtitle: 'Intranet y aplicativo móvil para tienda de ropa',
-    period: 'Septiembre – Diciembre 2025',
+    title: 'Microservicios Java',
+    subtitle: 'Backend de usuarios y productos',
+    period: 'Diciembre 2026',
     description:
-      'Intranet con control de accesos por roles, CRUD de empleados, productos y ventas con generación de boletas, y reportes con gráficos estadísticos de ventas. La app móvil incluye registro con validación de usuario por 2FA, carrito de compras, ventas y permisos de cámara, notificaciones y ubicación.',
-    image: modastyle,
-    tags: ['Spring Boot', 'React', 'React Native', 'TailwindCSS'],
-    repos: [
-      { label: 'Frontend web', url: 'https://github.com/SH4M1R/frontend-fullstack' },
-      { label: 'App móvil', url: 'https://github.com/SH4M1R/frontend-movil' },
-      { label: 'Backend', url: 'https://github.com/SH4M1R/backend-TiendaRopa' },
-    ],
+      'Backend con dos microservicios independientes (usuarios y productos) en Java 21 y Spring Boot, con arquitectura por capas, autenticación JWT con control de acceso por roles, validaciones y manejo global de excepciones. API REST lista para probar con Postman.',
+    image: microservicios,
+    tags: ['Java 21', 'Spring Boot', 'Spring Security', 'JWT', 'Maven'],
+    repos: [{ label: 'Repositorio', url: 'https://github.com/SH4M1R/microservicios-prueba' }],
   },
 ];
