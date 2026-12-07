@@ -59,7 +59,7 @@ export const projects: Project[] = [
   {
     title: 'Microservicios Java',
     subtitle: 'Backend de usuarios y productos',
-    period: 'Diciembre 2026',
+    period: 'Noviembre 2026',
     description:
       'Backend con dos microservicios independientes (usuarios y productos) en Java 21 y Spring Boot, con arquitectura por capas, autenticación JWT con control de acceso por roles, validaciones y manejo global de excepciones. API REST lista para probar con Postman.',
     image: microservicios,
